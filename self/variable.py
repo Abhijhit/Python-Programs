@@ -10,9 +10,17 @@
 # print(y)
 # print(x)
 # print(z)
-# Global variables can be used by everyone, both inside of functions and outside.
 
-x = "abhi"
+# x = "abhi" # Global variables can be used by everyone, both inside of functions and outside.
+
+# def myfunc():
+#     print("my name " + x)
+# myfunc()
+
 def myfunc():
-    print("my name " + x)
+  global x #if we use global keyword it will create global variable inside function
+  x = "fantastic"
+
 myfunc()
+
+print("Python is " + x)

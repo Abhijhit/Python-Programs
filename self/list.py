@@ -21,3 +21,34 @@ thislist[1:2]=["pear","guaua"]
 print(thislist)
 thislist.insert(4,"mango")
 print(thislist)
+#adding items
+#append() method
+thislist.append("orange")
+print(thislist)
+#Insert Items
+thislist.insert(4,"shitaphal")
+print(thislist)
+#extend list
+thatlist=["abhi","shubham","ritesh","abhishek"]
+thatlist.extend(thislist)
+print(thatlist)
+#add elements of tuple to list
+thislist = ["apple", "banana", "cherry"]
+thistuple = ("kiwi", "orange")
+thislist.extend(thistuple)
+print(thislist)
+#Remove Specified Item
+thislist.remove("banana")
+print(thislist)
+#The pop() method removes the specified index.
+thislist.pop(1)
+print(thislist)
+#The del keyword also removes the specified index:
+del thislist[0]
+print(thislist)
+#The clear() method empties the list.
+thislist.clear()
+print(thislist)
+#add
+thislist.insert(0,"abhi")
+print(thislist)

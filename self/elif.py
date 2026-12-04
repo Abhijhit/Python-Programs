@@ -13,15 +13,23 @@ The elif keyword allows you to check multiple expressions for True and execute a
 #     print("b is greater than a")
 
 # example user input
-score=int(input("score :"))
+# score=int(input("score :"))
 
-if score >=90:
-    print("Grade: A")
-elif score >=80:
-    print("Grade: B")
-elif score >=70:
-    print("Grade: C")
-elif score >=60:
-    print("Grade: D")
+# if score >=90:
+#     print("Grade: A")
+# elif score >=80:
+#     print("Grade: B")
+# elif score >=70:
+#     print("Grade: C")
+# elif score >=60:
+#     print("Grade: D")
+# else:
+#     print("fail")
+
+# This is more efficient than using multiple separate if statements because Python stops checking once it finds a true condition. 
+username = "Emil"
+
+if len(username)>0:
+    print(f"welcome,{username}!")
 else:
-    print("fail")
+    print("error")

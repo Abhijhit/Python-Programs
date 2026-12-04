@@ -33,3 +33,15 @@ if len(username)>0:
     print(f"welcome,{username}!")
 else:
     print("error")
+
+# Practical Examples
+# Ternary operators 
+# Q.Finding the maximum of two numbers:
+x=15
+y=20
+max = x if x>y else y
+print("max value :",max)
+# Q Setting a default value:
+username= ""
+displayname=username if username else "guest"
+print("welcome",displayname)

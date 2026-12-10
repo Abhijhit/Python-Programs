@@ -18,5 +18,6 @@ print(fruits)
 fruits = ["apple","banana","pineapple"]
 fruits.sort()
 print(fruits)
-
+fruits = ["apple","banana","pineapple"]
+print(fruits)
 

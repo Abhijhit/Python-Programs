@@ -5,7 +5,6 @@ class A:
     def __add__(self, other):
         return self.x + other.x
 
-a = A(10)
-b = A(20)
-
-print("Addition:", a + b)
+b = A(10)
+c = A(20)
+print("Addition:", b + c)

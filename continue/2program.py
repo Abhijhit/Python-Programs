@@ -1,4 +1,4 @@
-fruits=["mango","apple","guaua"]
-for x in fruits:
- print(fruits)
+names=["abhi","aksh","rits"]
+for x in names:
+ print(names)
  
